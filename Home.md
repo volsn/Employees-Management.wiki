@@ -1,5 +1,4 @@
 ## 1.0 Introduction
-___
 
 
 ### 1.1 Purpose  
@@ -23,7 +22,6 @@ The next chapter describes use case for both web service and web application.
 
 
 ## 2.0 Overall Description of Web Application
-___
 
 ### 2.1 Departments
 
